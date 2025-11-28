@@ -1,0 +1,7 @@
+{
+    "editor.tabSize": 2,
+    "workbench.productIconTheme": "fluent-icons",
+    "workbench.preferredDarkColorTheme": "codeSTACKr Theme",
+    "workbench.iconTheme": "material-icon-theme",
+    "files.autoSave": "onFocusChange"
+}
